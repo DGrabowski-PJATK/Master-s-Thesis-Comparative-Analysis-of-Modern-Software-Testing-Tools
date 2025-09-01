@@ -11,9 +11,10 @@ yarn-error.log
 target/
 *.class
 
-# Raporty
+# Raporty i nagrania
 allure-report/
 *.html
+PlaywrightTest/videos/
 
 # Systemowe
 .DS_Store
