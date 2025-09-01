@@ -1,0 +1,20 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE
+.idea/
+.vscode/
+
+# Java / Maven
+target/
+*.class
+
+# Raporty
+allure-report/
+*.html
+
+# Systemowe
+.DS_Store
+Thumbs.db

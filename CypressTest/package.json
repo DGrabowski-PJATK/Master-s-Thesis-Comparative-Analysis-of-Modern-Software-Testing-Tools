@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "open": "cypress open --browser chrome",
+    "run:headed": "cypress run --headed --browser chrome",
+    "run:spec": "cypress run --headed --browser chrome --spec \"cypress/e2e/**/juiceShop.spec.js\"",
+    "allure:generate": "npx allure generate --clean allure-results",
+    "allure:open": "npx allure open allure-report",
+    "test:allure": "cypress run && npm run allure:generate && npm run allure:open"
+  }
+}
